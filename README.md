@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cknitin/"><img src="https://img.shields.io/badge/Hire_me-LinkedIn-0A66C2?style=for-the-badge" alt="Hire me: connect on LinkedIn"></a>
+  <a href="mailto:nitin.mcaforte@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-e63b86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/cknitin/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
   <a href="https://github.com/cknitin?tab=repositories"><img src="https://img.shields.io/badge/Browse-Repositories-6d5bd0?style=for-the-badge&logo=github&logoColor=white" alt="Browse my repositories"></a>
 </p>
 
@@ -63,5 +64,5 @@ A Windows text editor built with **WPF**: multiple cursors, one-click list clean
 
 <p align="center">
   <b>Have a role or a project in mind?</b><br>
-  <a href="https://www.linkedin.com/in/cknitin/">Message me on LinkedIn</a> and tell me about it.
+  Email <a href="mailto:nitin.mcaforte@gmail.com">nitin.mcaforte@gmail.com</a> or <a href="https://www.linkedin.com/in/cknitin/">message me on LinkedIn</a>.
 </p>
