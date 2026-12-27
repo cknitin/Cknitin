@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/cknitin/"><img src="https://img.shields.io/badge/Hire_me-LinkedIn-0A66C2?style=for-the-badge" alt="Hire me: connect on LinkedIn"></a>
   <a href="https://github.com/cknitin?tab=repositories"><img src="https://img.shields.io/badge/Browse-Repositories-6d5bd0?style=for-the-badge&logo=github&logoColor=white" alt="Browse my repositories"></a>
 </p>
 
@@ -62,5 +63,5 @@ A Windows text editor built with **WPF**: multiple cursors, one-click list clean
 
 <p align="center">
   <b>Have a role or a project in mind?</b><br>
-  <a href="https://github.com/cknitin">Follow me on GitHub</a> to see what I build next.
+  <a href="https://www.linkedin.com/in/cknitin/">Message me on LinkedIn</a> and tell me about it.
 </p>
