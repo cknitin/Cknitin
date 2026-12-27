@@ -84,7 +84,29 @@ A Windows text editor built with **WPF**: multiple cursors, one-click list clean
 | Angular and UI demos | [Tree-grid-angular-demo](https://github.com/cknitin/Tree-grid-angular-demo) |
 | Kubernetes | [kubernetes](https://github.com/cknitin/kubernetes) |
 
-✍️ **Article:** [How to represent data using Ignite UI jQuery charts with MVC](https://www.c-sharpcorner.com/article/how-to-represent-data-using-ignite-ui-jquery-charts-with-mvc/) on C# Corner
+## ✍️ Articles
+
+**96 articles** and **2.8 million reads** on [C# Corner](https://www.c-sharpcorner.com/members/ck-nitin), where I'm a Platinum member.
+
+**Most read**
+
+| Article | Reads |
+|:--|--:|
+| [How To Install Angular](https://www.c-sharpcorner.com/article/how-to-install-angular) | 352k |
+| [Save RDLC Report as PDF at Run Time in C#](https://www.c-sharpcorner.com/article/save-report-rdlc-as-pdf-at-run-time-in-C-Sharp) | 238k |
+| [How to Create Report (RDLC) in WPF](https://www.c-sharpcorner.com/article/how-to-create-report-rdlc-in-wpf) | 227k |
+| [MVC Web API: Authorization & Authentication](https://www.c-sharpcorner.com/article/mvc-web-api-authorization-authentication) | 190k |
+| [Creating WCF Service, IIS Hosting and Consuming](https://www.c-sharpcorner.com/article/creating-wcf-service-iis-hosting-and-consuming) | 185k |
+| [Getting Started With MVVM Light With WPF](https://www.c-sharpcorner.com/article/getting-started-with-mvvm-light-with-wpf) | 171k |
+
+**Recent topics**
+
+- [Understanding Kestrel Web Server in .NET Core](https://www.c-sharpcorner.com/article/understanding-kestrel-web-server-in-net-core-deep-dive-with-real-world-exa)
+- [The Complete Guide to Writing Dockerfiles for .NET Applications](https://www.c-sharpcorner.com/article/the-complete-guide-to-writing-dockerfiles-for-net-applications)
+- [API Rate Limiting in .NET](https://www.c-sharpcorner.com/article/api-rate-limiting-in-net)
+- [Azure Service Bus vs Event Grid vs Event Hub](https://www.c-sharpcorner.com/article/cheatsheet-azure-service-bus-vs-event-grid-vs-event-hub)
+
+➡️ [See all my articles](https://www.c-sharpcorner.com/members/ck-nitin/articles)
 
 ---
 
