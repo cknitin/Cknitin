@@ -14,9 +14,11 @@ I'm a **Solution Architect at Lumina Datamatics**, based in Noida. I work with *
 
 ## 🤝 How I can help
 
-| 🖥️ Desktop | 📱 Mobile | 🌐 Web and APIs |
+I've been building software since **2007**, including 13 years as a Technical Lead. Today I work as a Solutions Architect.
+
+| 🏗️ Architecture | ☁️ Cloud and DevOps | 💻 .NET development |
 |:--|:--|:--|
-| Windows applications in WPF with the MVVM pattern | Cross-platform apps with Xamarin.Forms | ASP.NET MVC, Web API and Angular front ends |
+| Microservices and event-driven design with Azure Service Bus, Event Grid, Event Hub and RabbitMQ | Containers with Docker, Kubernetes and Azure Kubernetes Service, on Azure and AWS | Web APIs and applications in ASP.NET Core and MVC, desktop apps in WPF, data in SQL Server and PostgreSQL |
 
 **Open to** full-time roles, contract work and freelance projects.
 
