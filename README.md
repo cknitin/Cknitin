@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Nitin, Full Stack Developer in Noida, available for opportunities" width="100%">
+  <img src="assets/banner.svg" alt="Nitin, Solution Architect in Noida, available for opportunities" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## 👋 About me
 
-I'm a **full stack developer** based in Noida. I build desktop and mobile apps with **WPF** and **Xamarin.Forms**, and web applications with **ASP.NET MVC, Web API and Angular**. I care about code that the next person can read and change, which is why I lean on **SOLID principles** and proven **design patterns**.
+I'm a **Solution Architect at Lumina Datamatics**, based in Noida. I work with **.NET, Azure, Docker, Kubernetes and RabbitMQ**, and I build desktop and mobile apps with **WPF** and **Xamarin.Forms**, and web applications with **ASP.NET MVC, Web API and Angular**. I care about code that the next person can read and change, which is why I lean on **SOLID principles** and proven **design patterns**.
 
 ## 🤝 How I can help
 
